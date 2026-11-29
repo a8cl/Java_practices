@@ -11,19 +11,25 @@ public class Task_5 {
             System.out.println("===============================");
             System.out.print("Выберите действие: ");
 
-            byte choice = scanner.nextByte();
-            if (choice == 1) {
-                runCalculation();
-            } else if (choice == 2) {
+            if (scanner.hasNextByte()) {
+                byte choice = scanner.nextByte();
+                if (choice == 1) {
+                    runCalculation();
+                } else if (choice == 2) {
+                    System.out.println("===============================");
+                    program_info();
+                    System.out.println("===============================");
+                } else if (choice == 3) {
+                    System.out.println("===============================");
+                    dev_info();
+                    System.out.println("===============================");
+                } else if (choice == 4) {
+                    running = false;
+                }
+            } else {
+                scanner.next();
+                System.out.println("Введите число от 1 до 4");
                 System.out.println("===============================");
-                program_info();
-                System.out.println("===============================");
-            } else if (choice == 3) {
-                System.out.println("===============================");
-                dev_info();
-                System.out.println("===============================");
-            } else if (choice == 4) {
-                running = false;
             }
         }
     }
@@ -80,7 +86,7 @@ public class Task_5 {
             }
         }
         double result = calculate(deposit, percent, duration);
-        System.out.println("Итоговая прибыль: " + (result - deposit) + "р");
+        System.out.printf("Итоговая прибыль: %.2fр\n", (result - deposit));
     }
 
 

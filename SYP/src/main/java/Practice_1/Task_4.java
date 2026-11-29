@@ -19,7 +19,7 @@ public class Task_4 {
         }
 
         double result = calculate(deposit, percent, duration);
-        System.out.println("Итоговая прибыль: " + (result - deposit) + "р");
+        System.out.printf("Итоговая прибыль: %.2fр\n", (result - deposit));
     }
 
     public static double calculate(double deposit, double percent, int duration) {

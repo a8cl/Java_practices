@@ -13,6 +13,10 @@ public class Task_4 {
     }
 
     static double calculate(double A) {
-        return (Math.pow(A, 3) + Math.pow(A, 5) +Math.pow(A, 7));
+        double ASquared = A*A;
+        double APowThree = A * ASquared;
+        double APowFive = APowThree * ASquared;
+
+        return APowThree + APowFive + APowFive * ASquared;
     }
 }
